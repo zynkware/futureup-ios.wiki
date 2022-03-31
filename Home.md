@@ -4,8 +4,10 @@ Welcome to the futureup-ios wiki!
 [assets CyptoWallet.zip](https://github.com/zynkware/futureup-ios/files/8379009/assets.CyptoWallet.zip)
 
 ## Technical Presentation
-insert presentation
+[Zynk iOS Presentation P1.pdf](https://github.com/zynkware/futureup-ios/files/8389135/Zynk.iOS.Presentation.P1.pdf)
+
 
 ## Demo Presentation
 insert presentation
+
 
